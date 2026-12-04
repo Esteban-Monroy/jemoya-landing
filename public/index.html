@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jemoya Studio · Tecnología para tu negocio</title>
+<meta name="description" content="Páginas web, tiendas en línea, automatizaciones y herramientas a medida para que tu negocio en Colombia venda más y pierda menos tiempo.">
+<meta name="author" content="Jesús Esteban Monroy Yamá">
+<meta property="og:site_name" content="Jemoya Studio">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Jemoya Studio · Tecnología para tu negocio">
+<meta property="og:description" content="Páginas web, tiendas en línea, automatizaciones y herramientas a medida para negocios en Colombia.">
+<meta property="og:image" content="https://jemoya-studio.pages.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07070a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600&display=swap">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<button class="brand-intro" id="intro" type="button" aria-label="Saltar animación de Jemoya Studio" hidden>
+ <span class="intro-mark" aria-hidden="true">
+  <svg viewBox="0 0 200 200" class="intro-symbol" fill="none">
+   <defs>
+    <linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1b8"/><stop offset=".45" stop-color="#ffd23f"/><stop offset="1" stop-color="#e0a800"/></linearGradient>
+    <linearGradient id="is" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".55" stop-color="#c9d1da"/><stop offset="1" stop-color="#8e99a6"/></linearGradient>
+   </defs>
+   <polygon class="intro-hex" pathLength="1" points="100,10 177.9,55 177.9,145 100,190 22.1,145 22.1,55" stroke="url(#is)" stroke-width="2.2" stroke-linejoin="round"/>
+   <polygon class="intro-hex-inner" points="100,20 169.3,60 169.3,140 100,180 30.7,140 30.7,60" stroke="#c9d1da" stroke-opacity=".25"/>
+   <path class="intro-j" pathLength="1" d="M116 54V125L113.8 130.9 110.6 136.0 106.8 140.2 102.4 143.4 97.7 145.5 93.0 146.6 88.3 146.8 84.0 146.1 80.1 144.7 76.7 142.6 74.0 140.0 71.9 137.1 70.5 134.0 69.7 130.9 69.6 127.9 70.1 125.0 71.0 122.4 72.4 120.2 74.1 118.4 76.0 117.0 78.0 116.1 80.1 115.6 82.1 115.5 84.0 115.8 85.7 116.4 87.2 117.3 88.4 118.5 89.3 119.7 89.9 121.1 90.2 122.4 90.3 123.8 90.1 125.0 89.7 126.1 89.1 127.1 88.3 127.9 87.5 128.5 86.6 128.9 85.7 129.1 84.8 129.1 84.0 129.0 83.3 128.7 82.6 128.3 82.1 127.9 81.7 127.3 81.4 126.7 81.3 126.1 81.3 125.5 81.4 125.0 81.5 124.5 81.8 124.1 82.1 123.7 82.5 123.5 82.9 123.3 83.3 123.2 83.6 123.2 84.0 123.3" stroke="url(#ig)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+   <circle class="intro-dot" cx="116" cy="44" r="8" fill="url(#ig)"/>
+   <g class="intro-circuits" stroke="url(#is)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M116 72 H136 V58"/><path pathLength="1" d="M116 96 H138 V110 H150"/><path pathLength="1" d="M116 84 H100 V66"/></g>
+   <g class="intro-nodes" fill="#07070a" stroke="url(#is)" stroke-width="2.4"><circle cx="136" cy="54" r="4.5"/><circle cx="154" cy="110" r="4.5"/><circle cx="100" cy="62" r="4.5"/></g>
+   <circle class="intro-flash" cx="100" cy="100" r="70" fill="url(#ig)"/>
+  </svg>
+  <span class="intro-word display"><span class="intro-letter intro-letter-0 silver-metal">J</span><span class="intro-letter intro-letter-1 silver-metal">E</span><span class="intro-letter intro-letter-2 silver-metal">M</span><span class="intro-letter intro-letter-3 glow-gold">O</span><span class="intro-letter intro-letter-4 silver-metal">Y</span><span class="intro-letter intro-letter-5 silver-metal">A</span></span>
+  <span class="intro-studio display">STUDIO</span>
+ </span>
+</button>
+
+<header class="top">
+ <div class="wrap top-in">
+  <a href="#inicio" aria-label="Jemoya Studio, ir al inicio"><img src="/logo.svg" alt="Jemoya Studio" class="logo"></a>
+  <nav class="nav" aria-label="Principal">
+   <a href="#servicios">Servicios</a><a href="#casos">Casos</a><a href="#como-trabajo">Cómo trabajo</a><a href="#proposito">Propósito</a><a href="#contacto">Contacto</a>
+   <a class="btn btn-gold btn-sm wa" href="#" target="_blank" rel="noopener">Escríbeme</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuMovil">
+   <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+ </div>
+ <nav class="nav-movil" id="menuMovil" aria-label="Móvil" hidden>
+  <a href="#servicios">Servicios</a><a href="#casos">Casos</a><a href="#como-trabajo">Cómo trabajo</a><a href="#proposito">Propósito</a><a href="#contacto">Contacto</a>
+  <a class="btn btn-gold wa" href="#" target="_blank" rel="noopener">Escríbeme</a>
+ </nav>
+</header>
+
+<main>
+ <section id="inicio" class="hero">
+  <canvas id="galaxia" aria-hidden="true"></canvas>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+   <p class="eyebrow silver">Jemoya Studio</p>
+   <h1>Le pongo <span class="gold-metal">tecnología</span> a tu negocio</h1>
+   <p class="lead">Páginas web, tiendas en línea, automatizaciones y herramientas a medida para que tu negocio venda más y pierda menos tiempo.</p>
+   <div class="ctas">
+    <a class="btn btn-gold wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Hablemos por WhatsApp</a>
+    <a class="btn btn-silver" href="#casos">Ver trabajos reales</a>
+   </div>
+  </div>
+ </section>
+
+ <section id="servicios" class="wrap sec">
+  <p class="eyebrow gold">Servicios</p>
+  <h2>Lo que puedo hacer por tu negocio</h2>
+  <div class="grid g4">
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg></div><h3>Presencia web</h3><p>Landing pages y páginas web conectadas a WhatsApp para que los clientes te encuentren y te escriban.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4ZM3 6h18M16 10a4 4 0 0 1-8 0"/></svg></div><h3>Tiendas en línea</h3><p>Catálogo, carrito, promociones y pagos en línea, con un panel para que manejes productos e inventario.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M6 9v3a3 3 0 0 0 3 3h6"/></svg></div><h3>Automatización</h3><p>Excel y Google Sheets inteligentes, formularios, reportes e inventarios que se actualizan solos.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></div><h3>Sistemas a medida</h3><p>Calculadoras, menús digitales y herramientas internas que digitalizan los procesos de tu negocio.</p></article>
+  </div>
+ </section>
+
+ <section id="casos" class="wrap sec">
+  <p class="eyebrow gold">Casos reales</p>
+  <h2>Proyectos funcionando hoy</h2>
+  <div class="grid g5">
+   <article class="card big c3">
+    <p class="silver small">Vale · Belleza integral · Ipiales, Nariño</p>
+    <h3 class="h3big">Tienda en línea con panel de administración</h3>
+    <p class="muted">Tienda de perfumería y cuidado de la piel que vende con pago por adelantado y envíos a toda Colombia.</p>
+    <ul class="puntos">
+     <li>Catálogo con buscador, filtros por marca y categoría, kits de regalo y videos de asesoría.</li>
+     <li>Promociones automáticas por fechas y temporadas (Navidad, Día de la Madre…).</li>
+     <li>Panel para la dueña: productos, fotos en lote, carga desde Excel, inventario y pedidos.</li>
+     <li>Pagos con Wompi, políticas legales y pedidos por WhatsApp.</li>
+    </ul>
+    <a class="btn btn-gold" href="https://vale-tienda.valebelleza.workers.dev" target="_blank" rel="noopener">Ver la tienda <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+   </article>
+   <div class="c2 stack">
+    <article class="card spiral-card">
+     <svg class="spiral deco" viewBox="0 0 1000 1000" aria-hidden="true"></svg>
+     <p class="silver small">ASSA Soluciones · Ipiales, Nariño</p>
+     <h3>Landing page y calculadora</h3>
+     <p class="muted">Firma consultora en finanzas, propiedades y declaración de renta: página con WhatsApp y agendamiento de asesorías, y una calculadora de liquidación.</p>
+     <a class="btn btn-silver" href="https://assa-solutions-landing.lovable.app" target="_blank" rel="noopener">Ver la página <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+    </article>
+    <article class="card">
+     <p class="silver small">Demo para restaurantes</p>
+     <h3>Menú digital con pedidos por WhatsApp</h3>
+     <p class="muted">La carta de la mesa convertida en página: categorías, precios, código QR y pedido armado por WhatsApp.</p>
+     <a class="btn btn-silver" href="/demo-restaurante/" target="_blank" rel="noopener">Ver el ejemplo <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section id="como-trabajo" class="wrap sec">
+  <p class="eyebrow gold">Cómo trabajo</p>
+  <h2>Un proceso simple, sin sorpresas</h2>
+  <ol class="grid g4 pasos">
+   <li class="card"><span class="num display glow-gold">01</span><h3>Diagnóstico gratis</h3><p>Una llamada de 20 minutos para entender tu negocio y lo que necesitas.</p></li>
+   <li class="card"><span class="num display glow-gold">02</span><h3>Propuesta y precio claro</h3><p>Te digo qué voy a hacer, en cuánto tiempo y cuánto cuesta. Sin letra pequeña.</p></li>
+   <li class="card"><span class="num display glow-gold">03</span><h3>Construcción con avances</h3><p>Vas viendo el proyecto mientras crece y das tu opinión en cada etapa.</p></li>
+   <li class="card"><span class="num display glow-gold">04</span><h3>Entrega, capacitación y soporte</h3><p>Te enseño a usarlo, te dejo un manual y sigo pendiente después de la entrega.</p></li>
+  </ol>
+ </section>
+
+ <section id="sobre" class="wrap sec">
+  <p class="eyebrow gold">Sobre Jemoya</p>
+  <h2>Un nombre que es una promesa</h2>
+  <div class="prosa">
+   <p>Jemoya nace de mi nombre: <span class="fg"><b class="glow-gold">Je</b>sús Esteban <b class="glow-gold">Mo</b>nroy <b class="glow-gold">Ya</b>má</span>.</p>
+   <p>Soy estudiante de Ingeniería de Sistemas y Computación en la Pontificia Universidad Javeriana Cali y ayudo a negocios a dar el salto a lo digital. Cada proyecto lleva mi nombre, por eso lo hago bien.</p>
+  </div>
+ </section>
+
+ <section id="proposito" class="wrap sec">
+  <p class="eyebrow gold">Propósito</p>
+  <h2>Hacia dónde vamos</h2>
+  <div class="grid g2">
+   <article class="card big"><img src="/simbolo.svg" alt="" width="32" height="32"><h3>Misión</h3><p>Ayudar a los negocios de Colombia a trabajar mejor con tecnología: páginas que atraen clientes, automatizaciones que ahorran tiempo y herramientas hechas a la medida, explicadas en palabras sencillas y entregadas con el cuidado de quien firma cada proyecto con su nombre.</p></article>
+   <article class="card big"><svg viewBox="0 0 32 32" width="28" height="28" class="silver" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M16 16 C13 18 12 14 15 13 C20 10 23 18 18 21 C10 26 3 17 7 9 C11 1 24 2 28 11 C33 24 18 33 6 27"/></svg><h3>Visión</h3><p>Para 2030, ser el estudio tecnológico de confianza de los pequeños y medianos negocios del suroccidente colombiano, reconocido por convertir procesos manuales en sistemas que hacen crecer a los negocios de forma ordenada, como una espiral.</p></article>
+  </div>
+ </section>
+
+ <section id="contacto" class="wrap sec-final">
+  <div class="card final">
+   <svg class="spiral deco-c" viewBox="0 0 1000 1000" aria-hidden="true"></svg>
+   <h2>¿Tu negocio pierde tiempo en tareas repetitivas o no tiene página? <span class="gold-metal">Hablemos.</span></h2>
+   <a class="btn btn-gold btn-lg wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Escríbeme por WhatsApp</a>
+   <p class="muted">o escríbeme al correo <a class="mail" href="mailto:jemoyastudio@gmail.com">jemoyastudio@gmail.com</a></p>
+  </div>
+ </section>
+</main>
+
+<footer class="pie">
+ <div class="wrap pie-in">
+  <img src="/logo.svg" alt="Jemoya Studio" class="logo-pie">
+  <p class="muted small">Jemoya Studio · Fundado por Jesús Esteban Monroy Yamá</p>
+  <div class="pie-links small">
+   <div><a class="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:jemoyastudio@gmail.com">Correo</a><a href="https://github.com/Esteban-Monroy" target="_blank" rel="noopener">GitHub</a></div>
+   <p>© 2026</p>
+  </div>
+ </div>
+</footer>
+
+<a class="wa-flot wa" href="#" target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+
+<script src="/app.js"></script>
+</body>
+</html>
